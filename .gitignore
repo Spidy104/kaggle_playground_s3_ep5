@@ -1,0 +1,42 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+*.egg-info/
+
+# Kaggle / data files
+*.zip
+*.parquet
+
+# Model artifacts
+*.pkl
+*.joblib
+*.h5
+*.model
+*.bin
+
+# Logs / outputs
+logs/
+*.log
+/output/
+*.out
+*.err
+
+# IDEs
+.vscode/
+.idea/
